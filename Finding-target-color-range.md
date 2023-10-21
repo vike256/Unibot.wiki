@@ -4,6 +4,6 @@
 - Mess with the upper and lower value in HsvRangeTool until only the enemy color is visible
 
 It should look something like this:  
-<img src=https://i.imgur.com/uHlEZvE.png alt="Image" width="768"/>
+<img src=https://i.imgur.com/uHlEZvE.png alt="Image" width="768"/>  
 
 - Press `Print Upper Lower`
