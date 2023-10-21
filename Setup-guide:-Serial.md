@@ -1,5 +1,3 @@
-# Unibot serial guide
-
 ## Download and install Arduino IDE
 [[Guide: Download and install Arduino IDE|Guide#download-and-install-arduino-ide]]
 
