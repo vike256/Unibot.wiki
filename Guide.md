@@ -31,7 +31,7 @@ DO THIS STEP ONLY IF YOU ARE USING EXTERNAL HARDWARE TO SEND MOUSE INPUT
 
 ### Screen
 - `upper_color` and `lower_color` are used for target detection 
-    - See [Guide for finding HSV upper and lower color](HSV_Guide.md)  
+    - See [[Finding target color range|Finding-target-color-range]] 
 - `fov` sets the width and height of the target detection area that is in the center of the screen  
 - `resolution` is your game resolution  
 - `fps` is the target fps  
