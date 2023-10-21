@@ -16,7 +16,7 @@
 DO THIS STEP ONLY IF YOU ARE USING EXTERNAL HARDWARE TO SEND MOUSE INPUT
 - Go to https://www.arduino.cc/en/software
 - Download and install the latest Arduino IDE version (2.x.x)
-- If you are using a board with a RP2040 chip (fe. Raspberry Pi Pico): [RP2040 board setup](RP2040_Setup.md)
+- If you are using a board with a RP2040 chip (fe. Raspberry Pi Pico): [[RP2040 board setup for Arduino IDE|RP2040-board-setup-for-Arduino-IDE]]
 
 ## Config
 ### Communication
