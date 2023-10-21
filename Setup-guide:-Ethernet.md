@@ -30,7 +30,7 @@
 - Click `Upload`
 
 ## Config
-[Guide.md | Config](Guide.md#config)
+[[Guide: Config|Guide#config]]
 
 ## Run Unibot
-[Guide.md | Run Unibot](Guide.md#run-unibot)
+[[Guide: Run Unibot|Guide#run-unibot]]
