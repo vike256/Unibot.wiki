@@ -1,11 +1,4 @@
-# Guide for Unibot
-
-## Sections  
-[Setup specific guides](#setup-specific-guides)  
-[Hotkeys](#hotkeys)  
-[Download and install Arduino IDE](#download-and-install-arduino-ide)  
-[Config](#config)  
-[Run Unibot](#run-unibot)  
+# Guide for Unibot 
 
 ## Setup specific guides
 [[Ethernet|Setup-guide:-Ethernet]]  
