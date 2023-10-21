@@ -1,5 +1,5 @@
 ## Config
-[Config](Guide.md#config)
+[[Guide: Config|Guide#config]]
 
 ## Run Unibot
-[Run Unibot](Guide.md#run-unibot)
+[[Guide: Run Unibot|Guide#run-unibot]]
