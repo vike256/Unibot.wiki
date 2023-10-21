@@ -9,10 +9,10 @@ For early access and personalized assistance with setup and problem-solving, fee
 [Run Unibot](#run-unibot)  
 
 ## Setup specific guides
-[Ethernet](Ethernet.md)  
-[Serial](Serial.md)  
-[Wi-Fi](WiFi.md)  
-[No hardware](NoHardware.md)  
+[Ethernet](Setup guide: Ethernet)  
+[Serial](Setup guide: Serial)  
+[Wi-Fi](Setup guide: Wi-Fi)  
+[No hardware](Setup guide: No hardware)  
 
 ## Hotkeys
 - F1: Reload config
