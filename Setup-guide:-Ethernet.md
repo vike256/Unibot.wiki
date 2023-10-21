@@ -1,7 +1,7 @@
 # Unibot ethernet guide
 
 ## Download and install Arduino IDE
-[Guide.md | Download and install Arduino IDE](Guide.md#download-and-install-arduino-ide)
+[[Guide|Guide#download-and-install-arduino-ide]]
 
 ## Ethernet setup
 - Connect an ethernet cable from the board to the PC
