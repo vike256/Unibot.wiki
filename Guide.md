@@ -1,5 +1,3 @@
-# Guide for Unibot 
-
 ## Setup specific guides
 [[Ethernet|Setup-guide:-Ethernet]]  
 [[No hardware|Setup-guide:-No-hardware]]  
