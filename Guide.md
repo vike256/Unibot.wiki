@@ -8,10 +8,10 @@
 [Run Unibot](#run-unibot)  
 
 ## Setup specific guides
-[Ethernet](https://github.com/vike256/Unibot/wiki/Setup-guide:-Ethernet)  
-[No hardware](https://github.com/vike256/Unibot/wiki/Setup-guide:-No-hardware)  
-[Serial](https://github.com/vike256/Unibot/wiki/Setup-guide:-Serial)  
-[Wi-Fi](https://github.com/vike256/Unibot/wiki/Setup-guide:-Wi%E2%80%90Fi)  
+[[Ethernet|Setup-guide:-Ethernet]]  
+[[No hardware|Setup-guide:-No-hardware]]  
+[[Serial|Setup-guide:-Serial]]  
+[[Wi-Fi|Setup-guide:-Wi-Fi]]  
 
 ## Hotkeys
 - F1: Reload config
