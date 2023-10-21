@@ -25,6 +25,7 @@
 - Go to `Tools > Port` and select the correct port
 - In `ethernet.ino` change `mac` to your ethernet shield's MAC address
 - Change `ip` to the same range as your main connection (`x.x.x.y`, replace the `y` with any value that is not being used) (NOTE: This should be different from the IP in [Set ethernet shield IP](#set-ethernet-shield-ip))
+- Change `encrypt` to the same as in your `config.ini` (`true`/`false`)
 - Click `Upload`
 
 ## Config
