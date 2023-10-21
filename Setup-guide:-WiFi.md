@@ -1,13 +1,13 @@
 # Unibot Wi-Fi guide
 
 ## Download and install Arduino IDE
-[Guide.md | Download and install Arduino IDE](Guide.md#download-and-install-arduino-ide)
+[[Guide: Download and install Arduino IDE|Guide#download-and-install-arduino-ide]]
 
 ## Wi-Fi setup
 Setup Windows Mobile hotspot like this:  
 - Set your own Wi-Fi name and password
 - Set band to 2.4 GHz  
-<img src=https://i.imgur.com/Ghh0aka.png alt="Image" width="600"/>
+<img src=https://i.imgur.com/Ghh0aka.png alt="Image" width="600"/>  
 
 ## Control Panel setup
 Set up sharing with your main connection:
@@ -18,7 +18,7 @@ Set up sharing with your main connection:
 - Turn on `Allow other network users to connect through this computer's Internet connection`
 - Select your Wi-Fi hotspot from the dropdown
 - Click `OK`  
-<img src=https://i.imgur.com/kHX00BN.png alt="Image" width="400"/>
+<img src=https://i.imgur.com/kHX00BN.png alt="Image" width="400"/>  
 
 ## Upload ino file to board
 - Connect the board to the PC
@@ -36,7 +36,7 @@ Set up sharing with your main connection:
 The IP may reset everytime the board connects to Wi-Fi. Remember to update the IP.
 
 ## Config
-[Guide.md | Config](Guide.md#config)
+[[Guide: Config|Guide#config]]
 
 ## Run Unibot
-[Guide.md | Run Unibot](Guide.md#run-unibot)
+[[Guide: Run Unibot|Guide#run-unibot]]
