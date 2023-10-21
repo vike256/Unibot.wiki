@@ -1,5 +1,4 @@
 # Guide for Unibot
-For early access and personalized assistance with setup and problem-solving, feel free to explore my Patreon page. (Link available in my profile)  
 
 ## Sections  
 [Setup specific guides](#setup-specific-guides)  
@@ -9,10 +8,10 @@ For early access and personalized assistance with setup and problem-solving, fee
 [Run Unibot](#run-unibot)  
 
 ## Setup specific guides
-[Ethernet](Setup-guide:-Ethernet)  
-[Serial](Setup guide: Serial)  
-[Wi-Fi](Setup guide: Wi-Fi)  
-[No hardware](Setup guide: No hardware)  
+[Ethernet](https://github.com/vike256/Unibot/wiki/Setup-guide:-Ethernet)  
+[No hardware](https://github.com/vike256/Unibot/wiki/Setup-guide:-No-hardware)  
+[Serial](https://github.com/vike256/Unibot/wiki/Setup-guide:-Serial)  
+[Wi-Fi](https://github.com/vike256/Unibot/wiki/Setup-guide:-Wi%E2%80%90Fi)  
 
 ## Hotkeys
 - F1: Reload config
