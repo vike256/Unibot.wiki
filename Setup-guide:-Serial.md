@@ -1,7 +1,7 @@
 # Unibot serial guide
 
 ## Download and install Arduino IDE
-[Guide.md | Download and install Arduino IDE](Guide.md#download-and-install-arduino-ide)
+[[Guide: Download and install Arduino IDE|Guide#download-and-install-arduino-ide]]
 
 ## Upload ino file
 - Connect the board to the PC
@@ -11,7 +11,7 @@
 - Click `Upload`
 
 ## Config
-[Guide.md | Config](Guide.md#config)
+[[Guide: Config|Guide#config]]
 
 ## Run Unibot
-[Guide.md | Run Unibot](Guide.md#run-unibot)
+[[Guide: Run Unibot|Guide#run-unibot]]
