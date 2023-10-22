@@ -28,6 +28,9 @@ DO THIS STEP ONLY IF YOU ARE USING EXTERNAL HARDWARE TO SEND MOUSE INPUT
         - `port` is the port of your board
 
 ### Screen
+- `detection_type` is the target detection type used
+    - `pixel` detects target pixels on screen and aims at the nearest pixel
+    - `shape` detects shapes on screen and aims at the nearest shape
 - `upper_color` and `lower_color` are used for target detection 
     - See [[Finding target color range|Finding-target-color-range]] 
 - `fov` sets the width and height of the target detection area that is in the center of the screen  
@@ -38,18 +41,15 @@ DO THIS STEP ONLY IF YOU ARE USING EXTERNAL HARDWARE TO SEND MOUSE INPUT
     - Lower this if the aimbot is jittery
 
 ### Aim
-- `type` is the target detection type used
-    - `pixel` detects target pixels on screen and aims at the nearest pixel
-    - `shape` detects shapes on screen and aims at the nearest shape
-        - `head_height` determines the vertical position of the aim
-            - Should be in range `0 <= x <= 1`
-            - Value `0.5` aims at the center of the target
 - `offset` sets the aimbot to aim _x_ pixels below the target  
 - `smooth` sets the value used for calculating smoothess for the aimbot 
-    - Should be in range `0 < x <= 1`
+    - Should be in range `0 <= x < 1`
     - Higher value = less smoothing 
 - `speed` adjusts the mouse movement amount
-- `xMultiplier` divides the y-axis movement amount
+- `x_multiplier` divides the y-axis movement amount
+- `head_height` determines the vertical position of the aim
+    - Should be in range `0 <= x <= 1`
+    - Value `0.5` aims at the center of the target
 
 
 ### Recoil
