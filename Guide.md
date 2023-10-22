@@ -34,7 +34,6 @@ DO THIS STEP ONLY IF YOU ARE USING EXTERNAL HARDWARE TO SEND MOUSE INPUT
 - `upper_color` and `lower_color` are used for target detection 
     - See [[Finding target color range|Finding-target-color-range]] 
 - `fov` sets the width and height of the target detection area that is in the center of the screen  
-- `resolution` is your game resolution  
 - `fps` is the target fps  
     - Unibot will not loop more than `fps` times per second  
     - This setting should not be higher than your monitor's refresh rate  
