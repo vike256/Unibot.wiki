@@ -44,7 +44,6 @@ DO THIS STEP ONLY IF YOU ARE USING EXTERNAL HARDWARE TO SEND MOUSE INPUT
 - `offset` sets the aimbot to aim _x_ pixels below the target  
 - `smooth` sets the value used for calculating smoothess for the aimbot 
     - Should be in range `0 <= x < 1`
-    - Higher value = less smoothing 
 - `speed` adjusts the mouse movement amount
 - `x_multiplier` divides the y-axis movement amount
 - `head_height` determines the vertical position of the aim
