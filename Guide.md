@@ -1,7 +1,7 @@
 ## Setup specific guides
-[[Ethernet|Setup-guide:-Ethernet]]  
 [[No hardware|Setup-guide:-No-hardware]]  
 [[Serial|Setup-guide:-Serial]]  
+[[Ethernet|Setup-guide:-Ethernet]]  
 [[Wi-Fi|Setup-guide:-WiFi]]  
 
 ## Hotkeys
