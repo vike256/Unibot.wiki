@@ -1,8 +1,8 @@
 ## Setup specific guides
 [[No hardware|Setup-guide:-No-hardware]]  
 [[Serial|Setup-guide:-Serial]]  
-[[Ethernet|Setup-guide:-Ethernet]]  
 [[Wi-Fi|Setup-guide:-WiFi]]  
+[[Ethernet|Setup-guide:-Ethernet]]  
 
 ## Hotkeys
 - F1: Reload config
