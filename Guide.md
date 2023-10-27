@@ -8,6 +8,7 @@
 - F1: Reload config
 - F2: Toggle aim
 - F3: Toggle recoil
+- F4: Exit
 - Mouse5: Triggerbot
 
 ## Download and install Arduino IDE
