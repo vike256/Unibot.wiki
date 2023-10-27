@@ -4,13 +4,6 @@
 [[Wi-Fi|Setup-guide:-WiFi]]  
 [[Ethernet|Setup-guide:-Ethernet]]  
 
-## Hotkeys
-- F1: Reload config
-- F2: Toggle aim
-- F3: Toggle recoil
-- F4: Exit
-- Mouse5: Triggerbot
-
 ## Download and install Arduino IDE
 DO THIS STEP ONLY IF YOU ARE USING EXTERNAL HARDWARE TO SEND MOUSE INPUT
 - Go to https://www.arduino.cc/en/software
@@ -59,6 +52,18 @@ DO THIS STEP ONLY IF YOU ARE USING EXTERNAL HARDWARE TO SEND MOUSE INPUT
         - `recoilY` increases aiming offset when left button is pressed
         - `max_offset` is the maximum offset the recoil can have
         - `recover` sets how fast the recoil recovers when left button is not pressed
+
+### Key binds
+- `key_reload_config` reloads the config
+    - `F1` by default
+- `key_toggle_aim` toggles aimbot
+    - `F2` by default
+- `key_toggle_recoil` toggles recoil
+    - `F3` by default
+- `key_trigger` activates the triggerbot while holding
+    - `6` by default (==0x06 which is the keycode for mouse5)
+- `key_exit` closes Unibot
+    - `F4` by default
 
 ### Debug
 - `enabled`
