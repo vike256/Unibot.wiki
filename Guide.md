@@ -64,6 +64,10 @@ DO THIS STEP ONLY IF YOU ARE USING EXTERNAL HARDWARE TO SEND MOUSE INPUT
     - `6` by default (==0x06 which is the keycode for mouse5)
 - `key_exit` closes Unibot
     - `F4` by default
+- `aim_keys` sets aimbot on when any of the keys is pressed
+    - `off` sets aimbot to be always on
+    - Keys should listed as their keycode (integer, not hex)
+
 
 ### Debug
 - `enabled`
