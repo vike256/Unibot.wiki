@@ -66,7 +66,7 @@ DO THIS STEP ONLY IF YOU ARE USING EXTERNAL HARDWARE TO SEND MOUSE INPUT
     - `F4` by default
 - `aim_keys` sets aimbot on when any of the keys is pressed
     - `off` sets aimbot to be always on
-    - Keys should listed as their keycode (integer, not hex)
+    - Keys should listed as their keycode value (integer, not hex) ([Windows Virtual-Key Codes](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes))
 
 
 ### Debug
