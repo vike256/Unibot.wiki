@@ -109,4 +109,5 @@ To setup Unibot:
 - Use command `pip install -r requirements.txt`
 
 To run Unibot:
-- Run `Unibot/src/main.py` with Python
+- Run `run.bat`  
+**Or** just run `Unibot/src/main.py` with Python
