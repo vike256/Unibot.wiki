@@ -32,6 +32,14 @@ Not using any external hardware? Just continue reading this page.
     - Unibot will not loop more than `fps` times per second  
     - This setting should not be higher than your monitor's refresh rate  
     - Lower this if the aimbot is jittery
+- `capture_method` sets the library used for screengrab
+    - `dxcam` is faster
+    - Use `mss` if `dxcam` is not working on your system
+- `auto_detect_resolution`
+    - `true` to detect your monitors resolution automatically
+    - `false` if auto detection is not working
+        - `resolution_x` your resolution width
+        - `resolution_y` your resolution height
 
 ### Aim
 - `offset` sets the aimbot to aim _x_ pixels below the target  
