@@ -5,7 +5,7 @@
 [[Ethernet|Setup-guide:-Ethernet]]  
 
 ## Download and install Arduino IDE
-❗ **DO THIS STEP ONLY IF YOU ARE USING EXTERNAL HARDWARE TO SEND MOUSE INPUT**
+❗ **THIS STEP IS ONLY REQUIRED IF YOU ARE USING EXTERNAL HARDWARE TO SEND MOUSE INPUT**
 - Go to https://www.arduino.cc/en/software
 - Download and install the latest Arduino IDE version (2.x.x)
 - If you are using a board with a RP2040 chip (fe. Raspberry Pi Pico): [[RP2040 board setup for Arduino IDE|RP2040-board-setup-for-Arduino-IDE]]
@@ -54,19 +54,20 @@
         - `recover` sets how fast the recoil recovers when left button is not pressed
 
 ### Key binds
+Keys are read as their keycode value ([Windows Virtual-Key Codes](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes))  
 - `key_reload_config` reloads the config
-    - `F1` by default
+    - F1 by default
 - `key_toggle_aim` toggles aimbot
-    - `F2` by default
+    - F2 by default
 - `key_toggle_recoil` toggles recoil
-    - `F3` by default
-- `key_trigger` activates the triggerbot while holding
-    - `6` by default (==0x06 which is the keycode for mouse5)
+    - F3 by default
 - `key_exit` closes Unibot
-    - `F4` by default
+    - F4 by default
+- `key_trigger` activates the triggerbot while holding
+    - Mouse5 by default
 - `aim_keys` sets aimbot on when any of the keys is pressed
     - `off` sets aimbot to be always on
-    - Keys should listed as their keycode value (decimal, not hex) ([Windows Virtual-Key Codes](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes))
+    - Mouse1 and mouse2 by default
 
 
 ### Debug
