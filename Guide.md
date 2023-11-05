@@ -72,6 +72,8 @@ Keys are read as their keycode value ([Windows Virtual-Key Codes](https://learn.
     - F4 by default
 - `key_trigger` activates the triggerbot while holding
     - Mouse5 by default
+- `key_rapid_fire` activates rapid fire while holding
+     - Mouse4 by default
 - `aim_keys` sets aimbot on when any of the keys is pressed
     - `off` sets aimbot to be always on
     - Mouse1 and mouse2 by default
