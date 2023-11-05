@@ -53,6 +53,13 @@ Not using any external hardware? Just continue reading this page.
         - `max_offset` is the maximum offset the recoil can have
         - `recover` sets how fast the recoil recovers when left button is not pressed
 
+### Trigger
+- `trigger_delay` delays the triggerbot click
+    - `trigger_randomization` adds a randomized 0-_x_ ms delay
+
+### Rapid fire
+- `target_cps` sets the maximum clicks per second
+
 ### Key binds
 Keys are read as their keycode value ([Windows Virtual-Key Codes](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes))  
 - `key_reload_config` reloads the config
