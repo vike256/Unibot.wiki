@@ -46,6 +46,8 @@ Not using any external hardware? Just continue reading this page.
 - `smooth` sets the value used for calculating smoothess for the aimbot 
     - Should be in range `0 <= x < 1`
 - `speed` adjusts the mouse movement amount
+    - This value depends on your hardware, dpi, and in-game sensitivity. Try to find a value that works for you
+    - Decrease if aim is jittery
 - `x_multiplier` divides the y-axis movement amount
 - `head_height` determines the vertical position of the aim
     - Should be in range `0 <= x <= 1`
