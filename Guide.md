@@ -49,7 +49,7 @@ Not using any external hardware? Just continue reading this page.
     - This value depends on your hardware, dpi, and in-game sensitivity. Try to find a value that works for you
     - Decrease if aim is jittery
 - `x_multiplier` divides the y-axis movement amount
-- `head_height` determines the vertical position of the aim
+- `aim_height` determines the vertical position of the aim
     - Value should be between 0 and 1
     - Value `0.5` aims at the center of the target
 
