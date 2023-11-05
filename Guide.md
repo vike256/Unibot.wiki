@@ -44,13 +44,13 @@ Not using any external hardware? Just continue reading this page.
 ### Aim
 - `offset` sets the aimbot to aim _x_ pixels below the target  
 - `smooth` sets the value used for calculating smoothess for the aimbot 
-    - Should be in range `0 <= x < 1`
+    - Value should be 0-1
 - `speed` adjusts the mouse movement amount
     - This value depends on your hardware, dpi, and in-game sensitivity. Try to find a value that works for you
     - Decrease if aim is jittery
 - `x_multiplier` divides the y-axis movement amount
 - `head_height` determines the vertical position of the aim
-    - Should be in range `0 <= x <= 1`
+    - Value should be 0-1
     - Value `0.5` aims at the center of the target
 
 
