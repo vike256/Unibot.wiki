@@ -23,8 +23,10 @@ Not using any external hardware? Just continue reading this page.
 
 ### Screen
 - `detection_type` is the target detection type used
-    - `pixel` detects target pixels on screen and aims at the nearest pixel
-    - `shape` detects shapes on screen and aims at the nearest shape
+    - `pixel` detects target pixels on screen and aims at the nearest pixel  
+![image(detection_type = pixel)](https://i.imgur.com/F8tkbtf.png)
+    - `shape` detects shapes on screen and aims at the nearest shape  
+![image(detection_type = shape)](https://i.imgur.com/C3e6Nb2.png)
 - `upper_color` and `lower_color` are used for target detection 
     - See [[Finding target color range|Finding-target-color-range]] 
 - `fov` sets the width and height of the target detection area that is in the center of the screen  
@@ -44,15 +46,19 @@ Not using any external hardware? Just continue reading this page.
 
 ### Aim
 - `offset` sets the aimbot to aim _x_ pixels below the target  
-- `smooth` sets the value used for calculating smoothess for the aimbot 
+![image(offset = 20)](https://i.imgur.com/nIaGJCM.png)  
+Image: offset = 20
+- `smooth` sets the value used for calculating smoothess for the aimbot  
     - Value should be between 0 and 1
 - `speed` adjusts the mouse movement amount
     - This value depends on your hardware, dpi, and in-game sensitivity. Try to find a value that works for you
     - Decrease if aim is jittery
 - `x_multiplier` divides the y-axis movement amount
-- `aim_height` determines the vertical position of the aim
+- `aim_height` determines the vertical position of the aim  
     - Value should be between 0 and 1
-    - Value `0.5` aims at the center of the target
+    - Value `0.5` aims at the center of the target  
+![image(aim_height = 0.9)](https://i.imgur.com/5EPqCI4.png)  
+Image: aim_height = 0.9
 
 
 ### Recoil
