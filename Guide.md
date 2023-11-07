@@ -106,7 +106,7 @@ Keys are read as their keycode value ([Windows Virtual-Key Codes](https://learn.
 
 ## Run Unibot
 Requirements:
-- Python  
+- Python (3.10 or higher)  
 https://www.python.org/downloads/
 - pip  
 https://pip.pypa.io/en/stable/installation/
