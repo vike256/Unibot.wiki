@@ -45,7 +45,7 @@ Not using any external hardware? Just continue reading this page.
         - `resolution_y` your resolution height
 
 ### Aim
-- `offset` moves the fov according to the offset
+- `offset` moves the fov according to the offset  
 ![image(offset = 20)](https://i.imgur.com/nIaGJCM.png)  
 Image: offset = 20
 - `smooth` sets the value used for calculating smoothess for the aimbot  
