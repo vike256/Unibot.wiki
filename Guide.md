@@ -33,8 +33,10 @@ Not using any external hardware? Just continue reading this page.
     - This setting should not be higher than your monitor's refresh rate  
     - Lower this if the aimbot is jittery
 - `capture_method` sets the library used for screengrab
-    - `dxcam` is faster
-    - Use `mss` if `dxcam` is not working on your system
+    - `dxcam` is the default and faster method
+    - `mss` tends to be slower but is more compatible  
+    ❗ **TRY SETTING THIS TO `mss` IF UNIBOT IS NOT WORKING**
+    
 - `auto_detect_resolution`
     - `true` to detect your monitors resolution automatically
     - `false` if auto detection is not working
