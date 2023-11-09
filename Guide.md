@@ -73,6 +73,8 @@ Image: aim_height = 0.9
 ### Trigger
 - `trigger_delay` delays the triggerbot click
     - `trigger_randomization` adds a randomized 0-_x_ ms delay
+- `trigger_threshold` is the value used to check if a target is close enough to the center of the screen.
+    - Using values below 8 will have false positives when crosshair is close to a target.
 
 ### Rapid fire
 - `target_cps` sets the maximum clicks per second
