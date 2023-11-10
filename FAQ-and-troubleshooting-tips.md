@@ -21,5 +21,5 @@
 ### I can't upload script!!! (Fatal error: pins_arduino.h: No such file or directory)
 - Check that you have the right board and port selected in Arduino IDE. This can also happen if you did something wrong with boards.txt.
 
-### OSError: exception: access violation writing 0x000000XXXXXXXXXX
+### OSError: exception: access violation writing 0xX
 - From what I googled it seems like a issue with the DXCam library. Try switching capture_method to mss.
