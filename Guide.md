@@ -24,6 +24,7 @@ Not using any external hardware? Just continue reading this page.
 ### Screen
 - `detection_type` is the target detection type used
     - `pixel` detects target pixels on screen and aims at the nearest pixel  
+    ❗ **PIXEL DETECTION USES THE PIXEL CLOSEST TO THE CENTER OF THE SCREEN TO AIM. DO NOT USE A CROSSHAIR THAT BLOCKS PIXELS IN THE CENTER OF THE SCREEN. TRIGGERBOT ONLY SHOOTS WHEN THE CENTER PIXEL IS THE TARGET COLOR.**  
 ![image(detection_type = pixel)](https://i.imgur.com/F8tkbtf.png)
     - `shape` detects shapes on screen and aims at the nearest shape  
 ![image(detection_type = shape)](https://i.imgur.com/C3e6Nb2.png)
