@@ -30,10 +30,9 @@ Not using any external hardware? Just continue reading this page.
 - `upper_color` and `lower_color` are used for target detection 
     - See [[Finding target color range|Finding-target-color-range]] 
 - `fov` sets the width and height of the target detection area that is in the center of the screen  
-- `fps` is the target fps  
-    - Unibot will not loop more than `fps` times per second  
-    - This setting should not be higher than your monitor's refresh rate  
+- `fps` is the target fps Unibot will run  
     - Lower this to lower CPU usage
+    - This setting should not be higher than your monitor's refresh rate  
 - `capture_method` sets the library used for screengrab
     - `dxcam` is the default and faster method
     - `mss` tends to be slower but is more compatible  
