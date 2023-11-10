@@ -16,7 +16,7 @@
 - Yes. If it's against the game's rules to use these kind of tools, you will get banned if you get detected.
 
 ### I can't connect to the board!!! (ConnectionRefusedError: [WinError 10061])
-- You probably gave have an already used ip in the .ino-file. You should not reuse the ethernet shield ip as the socket ip. Check the guide.
+- You probably gave have an already used IP in the .ino-file. You should not reuse the ethernet shield IP as the socket IP. Check the guide.
 
 ### I can't upload script!!! (Fatal error: pins_arduino.h: No such file or directory)
 - Check that you have the right board and port selected in Arduino IDE. This can also happen if you did something wrong with boards.txt.
