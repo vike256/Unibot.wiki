@@ -33,6 +33,7 @@ Not using any external hardware? Just continue reading this page.
 - `fps` is the target fps  
     - Unibot will not loop more than `fps` times per second  
     - This setting should not be higher than your monitor's refresh rate  
+    - Lower this to lower CPU usage
 - `capture_method` sets the library used for screengrab
     - `dxcam` is the default and faster method
     - `mss` tends to be slower but is more compatible  
