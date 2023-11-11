@@ -1,4 +1,4 @@
-This section is completely optional and is not required to use Unibot.  
+**This section is completely optional and is not required to use Unibot.**  
 
 ### Arduino
 1. Locate C:\Program Files (x86)\Arduino\hardware\arduino\avr\boards.txt
