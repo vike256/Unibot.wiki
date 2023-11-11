@@ -30,7 +30,7 @@ Image with `detection_threshold = 3, 3`
 - `upper_color` and `lower_color` are used for target detection 
     - See [[Finding target color range|Finding-target-color-range]] 
 - `fov_x` and `fov_y` set the width and height of the target detection area that is in the center of the screen  
-- `shape_aim_fov_x` and `shape_aim_fov_y` set the width and height of the aiming area when using `detection_type = shape`  
+- `aim_fov_x` and `aim_fov_y` set the width and height of the aiming area   
 ![image(shape_aim_fov_x/y)](https://i.imgur.com/kLQn3TT.png)
 - `fps` is the target fps Unibot will run  
     - Lower this to lower CPU usage
