@@ -30,7 +30,8 @@ Not using any external hardware? Just continue reading this page.
 ![image(detection_type = shape)](https://i.imgur.com/C3e6Nb2.png)
 - `upper_color` and `lower_color` are used for target detection 
     - See [[Finding target color range|Finding-target-color-range]] 
-- `fov` sets the width and height of the target detection area that is in the center of the screen  
+- `fov_x` and `fov_y` set the width and height of the target detection area that is in the center of the screen  
+- `shape_aim_fov_x` and `shape_aim_fov_y` set the width and height of the aiming area when using `detection_type = shape`  
 - `fps` is the target fps Unibot will run  
     - Lower this to lower CPU usage
     - This setting should not be higher than your monitor's refresh rate  
