@@ -1,3 +1,5 @@
+This section is completely optional and is not required to use Unibot.  
+
 ### Arduino
 1. Locate C:\Program Files (x86)\Arduino\hardware\arduino\avr\boards.txt
 2. Copy Arduino Leonardo's section and paste it to the bottom
@@ -5,7 +7,7 @@
 4. Change all vid & pid values to the same as your mouse
 5. Change 'build.usb_product' to your mouse's name  
   
-If you want to disable the COM port add `-DCDC_DISABLED` to the line `leonardo.build.extra_flags={build.usb_flags}`
+If you want to disable the COM port add `-DCDC_DISABLED` to the line `leonardo.build.extra_flags={build.usb_flags}`  
 To re-enable COM port: https://github.com/khanxbahria/MouseInstruct#re-enable-cdc-serial
 
 ### Raspberry
