@@ -24,3 +24,7 @@
 ### OSError: exception: access violation writing 0xX
 - From what I googled it seems like a issue with the DXCam library. Try switching capture_method to mss.
 - Also someone mentioned that updating Python to 3.11.4 or newer fixed it.
+
+### Aimbot aims between multiple targets
+- A downside of colorbots.
+- Can be mitigated by adjusting `detection_threshold` and color range.
