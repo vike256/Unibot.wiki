@@ -1,17 +1,21 @@
-## Setup specific guides
+### Setup specific guides
 [[Serial|Setup-guide:-Serial]]  
 [[Wi-Fi|Setup-guide:-WiFi]]  
 [[Ethernet|Setup-guide:-Ethernet]]  
 Not using any external hardware? Just continue reading this page.   
 
-## Download and install Arduino IDE
+---
+
+### Download and install Arduino IDE
 ❗ **THIS STEP IS ONLY REQUIRED IF YOU ARE USING EXTERNAL HARDWARE TO SEND MOUSE INPUT**
 - Go to https://www.arduino.cc/en/software
 - Download and install the latest Arduino IDE version (2.x.x)
 - If you are using a board with a RP2040 chip (fe. Raspberry Pi Pico): [[RP2040 board setup for Arduino IDE|RP2040-board-setup-for-Arduino-IDE]]
 
-## Config
-### Communication
+---
+
+### Config
+Communication
 - `type` is the communication type used.  
     - `none` to use WinApi calls for mouse input
     - `driver` to use the Interception driver for mouse input (https://github.com/oblitum/Interception)
@@ -21,7 +25,7 @@ Not using any external hardware? Just continue reading this page.
         - `ip` is the IP of your board
         - `port` is the port of your board
 
-### Screen
+Screen
 - `detection_threshold` sets the threshold used for detecting shapes on the screen  
 Image with `detection_threshold = 1, 1`  
 ![image(detection_threshold = 1, 1)](https://i.imgur.com/F8tkbtf.png)  
@@ -46,7 +50,7 @@ Image with `detection_threshold = 3, 3`
         - `resolution_x` your resolution width
         - `resolution_y` your resolution height
 
-### Aim
+Aim
 - `offset` moves the fov according to the offset  
 ![image(offset = 20)](https://i.imgur.com/nIaGJCM.png)  
 Image: offset = 20
@@ -63,7 +67,7 @@ Image: offset = 20
 Image: aim_height = 0.9
 
 
-### Recoil
+Recoil
 - `mode` is the recoil method used
     - `move` for games where the bullet always hits the center of the screen
         - `recoilX` and `recoilY` set the move speed
@@ -72,16 +76,16 @@ Image: aim_height = 0.9
         - `max_offset` is the maximum offset the recoil can have
         - `recover` sets how fast the recoil recovers when left button is not pressed
 
-### Trigger
+Trigger
 - `trigger_delay` delays the triggerbot click
     - `trigger_randomization` adds a randomized 0-_x_ ms delay
 - `trigger_threshold` is the value used to check if a target is close enough to the center of the screen.
     - Using values below 8 will have false positives when crosshair is close to a target.
 
-### Rapid fire
+Rapid fire
 - `target_cps` sets the maximum clicks per second
 
-### Key binds
+Key binds
 Keys are read as their keycode value ([Windows Virtual-Key Codes](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes))  
 - `key_reload_config` reloads the config
     - F1 by default
@@ -100,15 +104,16 @@ Keys are read as their keycode value ([Windows Virtual-Key Codes](https://learn.
     - Mouse1 and mouse2 by default
 
 
-### Debug
+Debug
 - `enabled`
     - `true` enables debug mode
 - `display_mode` sets the FOV area image used for debugging
     - `game` displays the normal image
     - `mask` displays targets in white on a black background
 
+---
 
-## Run Unibot
+### Run Unibot
 Requirements:
 - Python (3.10 or higher)  
 https://www.python.org/downloads/
