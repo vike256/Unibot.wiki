@@ -1,7 +1,7 @@
-## Download and install Arduino IDE
+### Download and install Arduino IDE
 [[Guide: Download and install Arduino IDE|Guide#download-and-install-arduino-ide]]
 
-## Setup
+### Setup
 - Connect the ethernet shield to the same network as your PC (Ethernet cable from the shield to either the PC or your router)
 - Connect the board to your PC with an USB cable
 - Open `Unibot/src/ethernet/ethernet.ino` with Arduino IDE
@@ -12,8 +12,8 @@
 - Change `encrypt` to the same as in your `config.ini` (`true`/`false`)
 - Click `Upload`
 
-## Config
+### Config
 [[Guide: Config|Guide#config]]
 
-## Run Unibot
+### Run Unibot
 [[Guide: Run Unibot|Guide#run-unibot]]
