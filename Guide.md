@@ -4,15 +4,11 @@
 [[Ethernet|Setup-guide:-Ethernet]]  
 Not using any external hardware? Just continue reading this page.   
 
----
-
 ### Download and install Arduino IDE
 ❗ **THIS STEP IS ONLY REQUIRED IF YOU ARE USING EXTERNAL HARDWARE TO SEND MOUSE INPUT**
 - Go to https://www.arduino.cc/en/software
 - Download and install the latest Arduino IDE version (2.x.x)
 - If you are using a board with a RP2040 chip (fe. Raspberry Pi Pico): [[RP2040 board setup for Arduino IDE|RP2040-board-setup-for-Arduino-IDE]]
-
----
 
 ### Config
 Communication
@@ -110,8 +106,6 @@ Debug
 - `display_mode` sets the FOV area image used for debugging
     - `game` displays the normal image
     - `mask` displays targets in white on a black background
-
----
 
 ### Run Unibot
 Requirements:
