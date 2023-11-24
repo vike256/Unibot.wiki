@@ -103,6 +103,7 @@ Keys are read as their keycode value ([Windows Virtual-Key Codes](https://learn.
 ### Debug
 - `enabled`
     - `true` enables debug mode
+- `always_on` makes the debug display update even while aimbot and triggerbot are not in use
 - `display_mode` sets the FOV area image used for debugging
     - `game` displays the normal image
     - `mask` displays targets in white on a black background
