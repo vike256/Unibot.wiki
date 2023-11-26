@@ -55,7 +55,7 @@ Image: offset = 20
 - `speed` adjusts the mouse movement amount
     - This value depends on your hardware, dpi, and in-game sensitivity. Try to find a value that works for you
     - Decrease if aim is jittery
-- `x_multiplier` divides the y-axis movement amount
+- `y_speed` multiplies the speed for movements on the y-axis
 - `aim_height` determines the vertical position of the aim  
     - Value should be between 0 and 1
     - Value `0.5` aims at the center of the target  
