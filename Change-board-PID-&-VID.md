@@ -1,5 +1,3 @@
-**This section is completely optional and is not required to use Unibot.**  
-
 This is a guide on how to change your microcontroller's device IDs. This can be used to make the microcontoller input look like it is coming from an actual mouse instead of a microcontroller.  
 
 ### Arduino
