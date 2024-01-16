@@ -8,7 +8,9 @@
 
 ### Jittery aim
 - Jittering is a combination of low framerate and a high speed variable in the config  
-- A high speed in the config will also cause the aim to circle around the target  
+
+### Aim assist circles around the target
+- The speed is set too high  
 
 ### Do I need to spoof my board?
 - Certain anti-cheats may blocks mouse input from external hardware such as Arduinos. "Spoofing" or changing the board's indentifiers may bypass that problem.
