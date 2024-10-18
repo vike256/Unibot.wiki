@@ -110,6 +110,6 @@ Keys are read as their keycode value ([Windows Virtual-Key Codes](https://learn.
     - `mask` displays targets in white on a black background
 
 ## Run Unibot
-Minimum required Python version is 3.10
+Python version 3.12.7
 - Install requirements `pip install -r requirements.txt`
 - Run main.py just like you would run any other Python script 
