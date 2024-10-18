@@ -116,10 +116,6 @@ https://www.python.org/downloads/
 - pip  
 https://pip.pypa.io/en/stable/installation/
 
-To setup Unibot:
-- Open `Unibot` folder in terminal
-- Use command `pip install -r requirements.txt`
-
 To run Unibot:
-- Run `run.bat`  
-**Or** just run `Unibot/src/main.py` with Python
+- Install requirements `pip install -r requirements.txt`
+- Run main.py just like you would run any other Python script
