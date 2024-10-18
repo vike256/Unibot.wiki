@@ -24,7 +24,6 @@ Set up sharing with your main connection:
 - Go to `Tools > Board` and select the board you are using 
 - Go to `Tools > Port` and select the correct port
 - In `wifi.ino` change variables `ssid` and `password` to match your Wi-Fi name and password
-- Change `encrypt` to the same as in your `config.ini` (`true`/`false`)
 - Click `Upload`
 
 ## Check board IP
