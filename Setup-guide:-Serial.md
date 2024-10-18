@@ -6,7 +6,6 @@
 - Open `Unibot/src/serial/serial.ino` with Arduino IDE
 - Go to `Tools > Board` and select the board you are using 
 - Go to `Tools > Port` and select the correct port
-- Change `encrypt` to the same as in your `config.ini` (`true`/`false`)
 - Click `Upload`
 
 ## Config
