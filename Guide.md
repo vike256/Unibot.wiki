@@ -35,10 +35,6 @@ Image with `detection_threshold = 3, 3`
 - `fps` is the target fps Unibot will run  
     - Lower this to lower CPU usage
     - This setting should not be higher than your monitor's refresh rate  
-- `capture_method` sets the library used for screengrab
-    - `dxcam` is the default and faster method
-    - `mss` tends to be slower but is more compatible  
-    ❗ **TRY SETTING THIS TO `mss` IF UNIBOT IS NOT WORKING**
     
 - `auto_detect_resolution`
     - `true` to detect your monitors resolution automatically
