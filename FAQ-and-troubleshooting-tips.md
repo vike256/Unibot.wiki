@@ -12,9 +12,6 @@
 ### Aim assist circles around the target
 - The speed is set too high  
 
-### Do I need to spoof my board?
-- Certain anti-cheats may blocks mouse input from external hardware such as Arduinos. "Spoofing" or changing the board's indentifiers may bypass that problem.
-
 ### Will I get banned from X game by using this?
 - Yes, if it's against the game's rules to use these kind of tools.  
 
