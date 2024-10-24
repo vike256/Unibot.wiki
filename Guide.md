@@ -2,7 +2,7 @@
 [[Serial|Setup-guide:-Serial]]  
 [[Wi-Fi|Setup-guide:-WiFi]]  
 [[Ethernet|Setup-guide:-Ethernet]]  
-Not using any external hardware? Just continue reading this page.   
+Not using any external hardware? Just hop straight into updating the [config](#Config).   
 
 ## Download and install Arduino IDE
 ❗ **THIS STEP IS ONLY REQUIRED IF YOU ARE USING EXTERNAL HARDWARE TO SEND MOUSE INPUT**
