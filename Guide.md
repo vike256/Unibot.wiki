@@ -31,7 +31,7 @@ Image with `detection_threshold = 3, 3`
     - See [[Finding target color range|Finding-target-color-range]] 
 - `fov_x` and `fov_y` set the width and height of the target detection area that is in the center of the screen  
 - `aim_fov_x` and `aim_fov_y` set the width and height of the aiming area   
-![image(shape_aim_fov_x/y)](https://i.imgur.com/kLQn3TT.png)
+![image(shape_aim_fov_x/y)](https://i.imgur.com/Rv5NUUk.png)
 - `fps` is the target fps Unibot will run  
     - Lower this to lower CPU usage
     - This setting should not be higher than your monitor's refresh rate  
