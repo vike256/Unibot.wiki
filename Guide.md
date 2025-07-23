@@ -11,53 +11,53 @@ Not using any external hardware? Just hop straight into updating the [config](#C
 - If you are using a board with a RP2040 chip (fe. Raspberry Pi Pico): [[RP2040 board setup for Arduino IDE|RP2040-board-setup-for-Arduino-IDE]]
 
 ## Config
-### Communication
-- `type` is the communication type used.  
-    - `none` to use WinApi calls for mouse input
-    - `driver` to use the Interception driver for mouse input (https://github.com/oblitum/Interception)
-    - `serial` to use serial communication  
-        - `com_port` is the COM port of your board
-    - `socket` to use ethernet or Wi-Fi  
-        - `ip` is the IP of your board
-        - `port` is the port of your board
-
-### Screen
-- `detection_threshold` sets the threshold used for detecting shapes on the screen  
-Image with `detection_threshold = 1, 1`  
-![image(detection_threshold = 1, 1)](https://i.imgur.com/F8tkbtf.png)  
-Image with `detection_threshold = 3, 3`  
-![image(detection_threshold = 3, 3)](https://i.imgur.com/C3e6Nb2.png)  
-- `upper_color` and `lower_color` are used for target detection 
-    - See [[Finding target color range|Finding-target-color-range]] 
-- `fov_x` and `fov_y` set the width and height of the target detection area that is in the center of the screen  
-- `aim_fov_x` and `aim_fov_y` set the width and height of the aiming area   
-![image(shape_aim_fov_x/y)](https://i.imgur.com/Rv5NUUk.png)
-- `fps` is the target fps Unibot will run  
-    - Lower this to lower CPU usage
-    - This setting should not be higher than your monitor's refresh rate  
-    
-- `auto_detect_resolution`
-    - `true` to detect your monitors resolution automatically
-    - `false` if auto detection is not working
-        - `resolution_x` your resolution width
-        - `resolution_y` your resolution height
 
 ### Aim
-- `offset` moves the fov according to the offset  
+- `bot_input_type` is the communication type used.  
+    - `winapi` to use WinApi calls for mouse input
+    - `interception_driver` to use the Interception driver for mouse input (https://github.com/oblitum/Interception)
+    - `microcontroller_serial` to use serial communication  
+    - `microcontroller_socket` to use ethernet or Wi-Fi  
+- `screen_center_offset` moves the fov according to the offset  
 ![image(offset = 20)](https://i.imgur.com/nIaGJCM.png)  
 Image: offset = 20
-- `smooth` sets the value used for calculating smoothess for the aimbot  
+- `aim_smoothing_factor` sets the value used for calculating smoothess for the aimbot  
     - Value should be between 0 and 1
 - `speed` adjusts the mouse movement amount
     - This value depends on your hardware, dpi, and in-game sensitivity. Try to find a value that works for you
     - Decrease if aim is jittery
-- `y_speed` multiplies the speed for movements on the y-axis
+- `y_speed_multiplier` multiplies the speed for movements on the y-axis
 - `aim_height` determines the vertical position of the aim  
     - Value should be between 0 and 1
     - Value `0.5` aims at the center of the target  
 ![image(aim_height = 0.9)](https://i.imgur.com/5EPqCI4.png)  
 Image: aim_height = 0.9
 
+### Communication
+Configuration is only needed if you're using a microcontroller
+- `microcontroller_ip`
+- `microcontroller_port`
+
+### Screen
+- `group_close_target_blobs_threshold` sets the threshold used for detecting shapes on the screen  
+Image with `detection_threshold = 1, 1`  
+![image(detection_threshold = 1, 1)](https://i.imgur.com/F8tkbtf.png)  
+Image with `detection_threshold = 3, 3`  
+![image(detection_threshold = 3, 3)](https://i.imgur.com/C3e6Nb2.png)  
+- `upper_color` and `lower_color` are used for target detection 
+    - See [[Finding target color range|Finding-target-color-range]] 
+- `capture_fov_x` and `capture_fov_y` set the width and height of the target detection area that is in the center of the screen  
+- `aim_fov_x` and `aim_fov_y` set the width and height of the aiming area   
+![image(shape_aim_fov_x/y)](https://i.imgur.com/Rv5NUUk.png)
+- `max_loops_per_sec` is the target "fps" Unibot will run  
+    - Lower this to lower CPU usage
+    - Usually shouldn't be higher than your monitor's refresh rate  
+    
+- `auto_detect_resolution`
+    - `true` to detect your monitors resolution automatically
+    - `false` if auto detection is not working
+        - `resolution_x` your resolution width
+        - `resolution_y` your resolution height
 
 ### Recoil
 - `mode` is the recoil method used
