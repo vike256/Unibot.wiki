@@ -4,7 +4,7 @@
 ### Setup
 - Connect the ethernet shield to the same network as your PC (Ethernet cable from the shield to either the PC or your router)
 - Connect the board to your PC with an USB cable
-- Open `Unibot/src/ethernet/ethernet.ino` with Arduino IDE
+- Open `Unibot/src/microcontroller/ethernet.ino` with Arduino IDE
 - Go to `Tools > Board` and select the board you are using 
 - Go to `Tools > Port` and select the correct port
 - In `ethernet.ino` change `mac` to your ethernet shield's MAC address
