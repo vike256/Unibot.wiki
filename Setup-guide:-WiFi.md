@@ -20,7 +20,7 @@ Set up sharing with your main connection:
 
 ## Upload ino file to board
 - Connect the board to the PC
-- Open `Unibot/src/wifi/wifi.ino` with Arduino IDE
+- Open `Unibot/src/microcontroller/wifi.ino` with Arduino IDE
 - Go to `Tools > Board` and select the board you are using 
 - Go to `Tools > Port` and select the correct port
 - In `wifi.ino` change variables `ssid` and `password` to match your Wi-Fi name and password
