@@ -3,7 +3,7 @@
 
 ## Upload ino file
 - Connect the board to the PC
-- Open `Unibot/src/serial/serial.ino` with Arduino IDE
+- Open `Unibot/src/microcontroller/serial.ino` with Arduino IDE
 - Go to `Tools > Board` and select the board you are using 
 - Go to `Tools > Port` and select the correct port
 - Click `Upload`
