@@ -37,6 +37,7 @@ Image: aim_height = 0.9
 Configuration is only needed if you're using a microcontroller
 - `microcontroller_ip`
 - `microcontroller_port`
+- `com_port`
 
 ### Screen
 - `group_close_target_blobs_threshold` sets the threshold used for detecting shapes on the screen  
