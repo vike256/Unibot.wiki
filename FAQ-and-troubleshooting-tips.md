@@ -1,26 +1,36 @@
+# FAQ and troubleshooting tips
+
 ### I can't get it to work!!!
+
 - Check the guide.
 - For testing use a game that does not have an anti-cheat. Certain anti-cheats block weird mouse inputs.
 - Check the debug display.
 
 ### Aim assist turns on when using triggerbot or rapid fire
-- You have mouse1 set as an aim key, therefore clicks made by the cheat will trigger the aim assist on.  
+
+- You have mouse1 set as an aim key, therefore clicks made by the cheat will trigger the aim assist on.
 
 ### Jittery aim
-- Jittering is a combination of low framerate and a high speed variable in the config  
+
+- Jittering is a combination of low framerate and a high speed variable in the config
 
 ### Aim assist circles around the target
-- The speed is set too high  
+
+- The speed is set too high
 
 ### Will I get banned from X game by using this?
-- Yes, if it's against the game's rules to use these kind of tools.  
+
+- Yes, if it's against the game's rules to use these kind of tools.
 
 ### ConnectionRefusedError: [WinError 10061]
-- You probably have an already used IP in the .ino-file.  
+
+- You probably have an already used IP in the .ino-file.
 
 ### Fatal error: pins_arduino.h: No such file or directory
+
 - Check that you have the right board and port selected in Arduino IDE. This can also happen if you did something wrong with boards.txt.
 
 ### Aim assist gets stuck between multiple targets
+
 - A downside of colorbots.
-- Can be mitigated by adjusting `detection_threshold` and color range.
+- Can be mitigated by adjusting `group_close_target_blobs_threshold` and color range.
