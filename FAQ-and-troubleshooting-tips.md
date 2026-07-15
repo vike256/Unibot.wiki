@@ -1,6 +1,6 @@
 # FAQ and troubleshooting tips
 
-### I can't get it to work!!!
+### I can't get it to work!!
 
 - Check the guide.
 - For testing use a game that does not have an anti-cheat. Certain anti-cheats block weird mouse inputs.
