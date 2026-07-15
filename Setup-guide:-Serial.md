@@ -16,7 +16,7 @@
 
 Set `type = serial` in the `[communication]` section of `config.ini`.
 
-Set `com_port` to your board's COM port number.
+Set `com_port` to your board's COM port number
 
 ## Run Unibot
 
