@@ -50,7 +50,7 @@ If you don't have a shared Wi-Fi network, use Windows Mobile Hotspot:
 
 Set `type = socket` in the `[communication]` section of `config.ini`.
 
-Set `microcontroller_ip` to the board's IP address.
+Set `microcontroller_ip` to the board's IP address
 
 ## Run Unibot
 
