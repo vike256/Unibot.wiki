@@ -130,7 +130,7 @@ Keys are read as their keycode value ([Windows Virtual-Key Codes](https://learn.
 ## Run Unibot
 
 - Install requirements `pip install -r requirements.txt`
-- Run `main.py` just like you would run any other Python script
+- Run `main.py`
 
 ```bash
 python main.py
