@@ -19,7 +19,7 @@
 
 Set `type = socket` in the `[communication]` section of `config.ini`.
 
-Set `microcontroller_ip` to the board's IP address.
+Set `microcontroller_ip` to the board's IP address
 
 ## Run Unibot
 
